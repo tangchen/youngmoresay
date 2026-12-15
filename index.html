@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>YOUNG MORE SAY™（羊毛衫）— 针织编辑企划</title>
+  <meta
+    name="description"
+    content="YOUNG MORE SAY™（羊毛衫）— 精纺美丽诺针织服饰企划，包含首发系列、阿姨保暖审核指数与防烘干护理指南。"
+  >
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="skipLink">跳至正文</a>
+
+  <!-- Top Editorial Ticker -->
+  <div class="ticker" role="region" aria-label="品牌公告">
+    <div class="ticker-track">
+      <div class="ticker-group">
+        <span>YOUNG MORE SAY™ · 羊毛衫</span>
+        <span aria-hidden="true">◆</span>
+        <span data-i18n="ticker1">秋冬首发系列</span>
+        <span aria-hidden="true">◆</span>
+        <span data-i18n="ticker2">精纺美丽诺针织</span>
+        <span aria-hidden="true">◆</span>
+        <span data-i18n="ticker3">天冷了，羊毛衫穿了吗？</span>
+        <span aria-hidden="true">◆</span>
+        <span data-i18n="ticker4">严禁滚筒烘干</span>
+        <span aria-hidden="true">◆</span>
+        <span data-i18n="ticker5">100% 精纺美丽诺羊毛</span>
+        <span aria-hidden="true">◆</span>
+      </div>
+      <div class="ticker-group" aria-hidden="true">
+        <span>YOUNG MORE SAY™ · 羊毛衫</span>
+        <span>◆</span>
+        <span data-i18n="ticker1">秋冬首发系列</span>
+        <span>◆</span>
+        <span data-i18n="ticker2">精纺美丽诺针织</span>
+        <span>◆</span>
+        <span data-i18n="ticker3">天冷了，羊毛衫穿了吗？</span>
+        <span>◆</span>
+        <span data-i18n="ticker4">严禁滚筒烘干</span>
+        <span>◆</span>
+        <span data-i18n="ticker5">100% 精纺美丽诺羊毛</span>
+        <span>◆</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand-lockup" href="#hero">
+        <span class="brand-name">YOUNG MORE SAY™</span>
+        <span class="brand-cn" lang="zh-Hans">羊毛衫</span>
+      </a>
+
+      <nav class="site-nav" aria-label="主导航">
+        <a href="#heritage" data-i18n="navHeritage">品牌故事</a>
+        <a href="#capsule" data-i18n="navCapsule">首发系列</a>
+        <a href="#warmth-index" data-i18n="navWarmth">保暖指数</a>
+        <a href="#care" data-i18n="navCare">护理说明</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Language toggle">
+          <button type="button" id="lang-zh" class="lang-btn is-active" aria-pressed="true">中文</button>
+          <button type="button" id="lang-en" class="lang-btn" aria-pressed="false">EN</button>
+        </div>
+
+        <button
+          type="button"
+          id="open-bag-btn"
+          class="bag-trigger"
+          aria-controls="bag-modal"
+          aria-expanded="false"
+        >
+          <span data-i18n="bagButtonLabel">衣袋</span>
+          <span class="bag-badge" id="bag-count">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="hero" class="hero section-border">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">ARCHIVE 01 / 秋冬针织企划</p>
+          <h1>YOUNG MORE SAY™</h1>
+          <p class="phonetic-line">
+            <span lang="zh-Hans">羊毛衫</span> · /jʌŋ mɔːr seɪ/ ·
+            <span data-i18n="heroPhoneticSub">精纺美丽诺羊毛针织</span>
+          </p>
+          <p class="lead" data-i18n="heroLead">
+            专为十月第一阵凉风打造的厚实美丽诺针织系列——在家人伸手摸你手腕之前，先把领口和温度都穿妥当。
+          </p>
+
+          <div class="pronounce-row">
+            <button type="button" id="pronounce-btn" class="btn btn-outline">
+              <svg class="btn-icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4.03v8.05A4.49 4.49 0 0 0 16.5 12zm2.5 0a7 7 0 0 1-3.8 6.23l.9 1.79A9 9 0 0 0 21 12a9 9 0 0 0-4.9-8.02l-.9 1.79A7 7 0 0 1 19 12z" />
+              </svg>
+              <span data-i18n="pronounceBtn">试听发音：“Young More Say”</span>
+            </button>
+            <span id="pronounce-status" class="pronounce-status" aria-live="polite" data-i18n="pronounceStatusDefault">
+              点击朗读“Young More Say”谐音发音。
+            </span>
+          </div>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#capsule" data-i18n="heroCtaPrimary">浏览首发系列</a>
+            <a class="btn btn-ghost" href="#warmth-index" data-i18n="heroCtaSecondary">测试保暖指数</a>
+          </div>
+        </div>
+
+        <aside class="hero-plate" aria-label="织唛规格展示">
+          <div class="plate-frame">
+            <div class="plate-meta">
+              <span data-i18n="plateMetaLeft">PLATE 01 / 梭织领标</span>
+              <span>7GG · 2-PLY · 19.5µm</span>
+            </div>
+            <svg
+              class="editorial-svg"
+              viewBox="0 0 420 340"
+              role="img"
+              aria-label="YOUNG MORE SAY 针织纹理与梭织领标插画"
+            >
+              <defs>
+                <pattern id="rib-pattern" width="14" height="14" patternUnits="userSpaceOnUse">
+                  <path d="M0 0 L7 7 L14 0" fill="none" stroke="#dcd6ca" stroke-width="1" />
+                  <path d="M0 7 L7 14 L14 7" fill="none" stroke="#e7e1d6" stroke-width="1" />
+                </pattern>
+              </defs>
+              <rect x="0" y="0" width="420" height="340" fill="#fbfaf7" />
+              <rect x="16" y="16" width="388" height="308" fill="url(#rib-pattern)" stroke="#dcd6ca" stroke-width="1" />
+              <!-- Woven neck label -->
+              <rect x="74" y="64" width="272" height="176" fill="#f6f4ef" stroke="#1c1a17" stroke-width="1.5" />
+              <rect x="82" y="72" width="256" height="160" fill="none" stroke="#dcd6ca" stroke-width="1" />
+              <!-- Stitch marks on label corners -->
+              <line x1="74" y1="78" x2="86" y2="78" stroke="#8b261d" stroke-width="2" />
+              <line x1="334" y1="78" x2="346" y2="78" stroke="#8b261d" stroke-width="2" />
+              <line x1="74" y1="226" x2="86" y2="226" stroke="#8b261d" stroke-width="2" />
+              <line x1="334" y1="226" x2="346" y2="226" stroke="#8b261d" stroke-width="2" />
+              <!-- Label typography -->
+              <text x="210" y="112" text-anchor="middle" fill="#8b261d" font-family="monospace" font-size="11" letter-spacing="2.2">
+                ARCHIVE 01 · AUTUMN / WINTER
+              </text>
+              <text x="210" y="150" text-anchor="middle" fill="#1c1a17" font-family="Georgia, serif" font-size="22" font-weight="600" letter-spacing="1.2">
+                YOUNG MORE SAY™
+              </text>
+              <text x="210" y="182" text-anchor="middle" fill="#1c1a17" font-family="'Songti SC', Georgia, serif" font-size="22">
+                羊 毛 衫
+              </text>
+              <line x1="120" y1="198" x2="300" y2="198" stroke="#dcd6ca" stroke-width="1" />
+              <text x="210" y="218" text-anchor="middle" fill="#5c574f" font-family="monospace" font-size="10" letter-spacing="1.3">
+                100% EXTRAFINE MERINO · NO TUMBLE DRY
+              </text>
+              <!-- Bottom plate footer -->
+              <text x="28" y="298" fill="#5c574f" font-family="monospace" font-size="10" letter-spacing="1">
+                LOT NO. YMS-001
+              </text>
+              <text x="392" y="298" text-anchor="end" fill="#8b261d" font-family="monospace" font-size="10" letter-spacing="1">
+                19.5µm · 7GG
+              </text>
+            </svg>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Heritage Section -->
+    <section id="heritage" class="section section-border">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="heritageEyebrow">01 / 品牌故事与缘起</p>
+          <h2 class="heritage-quote" data-i18n="heritageHeading">“羊毛衫穿了吗？”</h2>
+          <p class="section-subtitle" data-i18n="heritageSub">
+            比起天气预报和室内恒温器，秋天的到来往往始于家里长辈那句准时的叮嘱。
+          </p>
+        </div>
+
+        <div class="heritage-grid">
+          <div class="heritage-narrative">
+            <p data-i18n="heritageP1">
+              “Young More Say”源自“羊毛衫”的趣味谐音。每到换季降温，长辈们总会在你出门前看一眼领口、摸一下手腕，然后再三确认里面有没有多加一件针织打底。
+            </p>
+            <p data-i18n="heritageP2">
+              YOUNG MORE SAY™ 将这份日常里的细心叮嘱，转化为克制耐穿的针织设计：选用长纤维精纺美丽诺羊毛，采用手工对目套口工艺，肩线平整不紧绷，领口高度也经得起严苛的家族检视。
+            </p>
+          </div>
+
+          <aside class="lexicon-card" aria-label="工艺与材质档案">
+            <div class="card-bar">
+              <span data-i18n="craftCardTitle">工艺与材质档案</span>
+              <span data-i18n="craftCardTag">KNITWEAR SPEC</span>
+            </div>
+            <dl class="lexicon-list">
+              <div class="lexicon-row">
+                <dt>
+                  <span class="lex-term" data-i18n="craft1Title">精纺美丽诺</span>
+                  <span class="lex-cn" data-i18n="craft1Meta">19.5µm 澳毛</span>
+                </dt>
+                <dd data-i18n="craft1Desc">精选 19.5 微米超细美丽诺羊毛，贴身穿着柔软不扎肤，兼顾保暖性与垂坠感。</dd>
+              </div>
+              <div class="lexicon-row">
+                <dt>
+                  <span class="lex-term" data-i18n="craft2Title">全成型织造</span>
+                  <span class="lex-cn" data-i18n="craft2Meta">手工对目套口</span>
+                </dt>
+                <dd data-i18n="craft2Desc">衣片按版型逐针收放并手工对目缝合，消除肩部多余接缝厚度，久穿不易变形。</dd>
+              </div>
+              <div class="lexicon-row">
+                <dt>
+                  <span class="lex-term" data-i18n="craft3Title">日常护理</span>
+                  <span class="lex-cn" data-i18n="craft3Meta">冷水手洗平铺晾干</span>
+                </dt>
+                <dd data-i18n="craft3Desc">遵循天然动物纤维护理准则，冷水轻柔手洗并平铺阴干，远离任何高温烘干设备。</dd>
+              </div>
+            </dl>
+            <div class="spec-strip">
+              <span data-i18n="spec1">19.5µm 美丽诺</span>
+              <span data-i18n="spec2">全成型织片</span>
+              <span data-i18n="spec3">冷水手洗</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Debut Capsule Section -->
+    <section id="capsule" class="section section-border">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="capsuleEyebrow">02 / 首发系列 — 04 件单品</p>
+          <h2 data-i18n="capsuleHeading">秋冬首发胶囊系列</h2>
+          <p class="section-subtitle" data-i18n="capsuleSub">
+            四件编号针织日常单品与帆布防烘干提示袋。选择尺码并加入衣袋。
+          </p>
+        </div>
+
+        <div class="capsule-grid">
+          <!-- Item 1 -->
+          <article class="product-card">
+            <div class="product-head">
+              <span data-i18n="p1Code">NO. 01 / 7 针圆领</span>
+              <span data-i18n="p1Material">100% 美丽诺</span>
+            </div>
+            <div class="product-visual">
+              <svg viewBox="0 0 240 190" role="img" aria-label="日常圆领羊毛衫平面图">
+                <path
+                  d="M68 42 L95 34 Q120 50 145 34 L172 42 L202 106 L176 118 L162 82 L162 158 L78 158 L78 82 L64 118 L38 106 Z"
+                  fill="#efeae0"
+                  stroke="#1c1a17"
+                  stroke-width="1.5"
+                  stroke-linejoin="round"
+                />
+                <path d="M95 34 Q120 54 145 34" fill="none" stroke="#1c1a17" stroke-width="1.5" />
+                <line x1="78" y1="148" x2="162" y2="148" stroke="#8b261d" stroke-width="1" stroke-dasharray="3 2" />
+                <line x1="88" y1="84" x2="88" y2="146" stroke="#dcd6ca" stroke-width="1" />
+                <line x1="152" y1="84" x2="152" y2="146" stroke="#dcd6ca" stroke-width="1" />
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3 data-i18n="p1Name">「日常」圆领羊毛衫</h3>
+              <p class="product-desc" data-i18n="p1Desc">
+                燕麦混纺色调 7 针平纹织法，马鞍肩廓形搭配双层罗纹领口，单穿或内搭都利落得体。
+              </p>
+              <div class="product-price">$280</div>
+              <div class="product-controls">
+                <label class="sr-only" for="size-everyday" data-i18n="p1SizeLabel">选择「日常」圆领羊毛衫尺码</label>
+                <select id="size-everyday" class="size-select">
+                  <option value="S">S 码</option>
+                  <option value="M" selected>M 码</option>
+                  <option value="L">L 码</option>
+                  <option value="XL">XL 码</option>
+                </select>
+                <button
+                  type="button"
+                  class="btn btn-primary add-to-bag-btn"
+                  data-id="everyday-crewneck"
+                  data-price="280"
+                  data-i18n="addToBag"
+                >
+                  加入衣袋
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 2 -->
+          <article class="product-card">
+            <div class="product-head">
+              <span data-i18n="p2Code">NO. 02 / 5 针坑条</span>
+              <span data-i18n="p2Material">羊毛羊绒混纺</span>
+            </div>
+            <div class="product-visual">
+              <svg viewBox="0 0 240 190" role="img" aria-label="复古高领羊绒衫平面图">
+                <rect x="98" y="20" width="44" height="24" rx="2" fill="#e5dfd2" stroke="#1c1a17" stroke-width="1.5" />
+                <line x1="98" y1="32" x2="142" y2="32" stroke="#1c1a17" stroke-width="1" />
+                <path
+                  d="M66 48 L98 44 L142 44 L174 48 L204 112 L176 122 L162 84 L162 162 L78 162 L78 84 L64 122 L36 112 Z"
+                  fill="#dcd4c6"
+                  stroke="#1c1a17"
+                  stroke-width="1.5"
+                  stroke-linejoin="round"
+                />
+                <line x1="100" y1="54" x2="100" y2="162" stroke="#c3b9a7" stroke-width="1" />
+                <line x1="120" y1="54" x2="120" y2="162" stroke="#c3b9a7" stroke-width="1" />
+                <line x1="140" y1="54" x2="140" y2="162" stroke="#c3b9a7" stroke-width="1" />
+                <line x1="78" y1="152" x2="162" y2="152" stroke="#8b261d" stroke-width="1" />
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3 data-i18n="p2Name">「复古」高领羊绒衫</h3>
+              <p class="product-desc" data-i18n="p2Desc">
+                立挺翻折高领有效挡住秋冬季冷风。炭灰美丽诺羊毛混纺 15% 山羊绒，细腻保暖。
+              </p>
+              <div class="product-price">$340</div>
+              <div class="product-controls">
+                <label class="sr-only" for="size-classic" data-i18n="p2SizeLabel">选择「复古」高领羊绒衫尺码</label>
+                <select id="size-classic" class="size-select">
+                  <option value="S">S 码</option>
+                  <option value="M" selected>M 码</option>
+                  <option value="L">L 码</option>
+                  <option value="XL">XL 码</option>
+                </select>
+                <button
+                  type="button"
+                  class="btn btn-primary add-to-bag-btn"
+                  data-id="classic-turtleneck"
+                  data-price="340"
+                  data-i18n="addToBag"
+                >
+                  加入衣袋
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 3 -->
+          <article class="product-card">
+            <div class="product-head">
+              <span data-i18n="p3Code">NO. 03 / 3 针粗织</span>
+              <span data-i18n="p3Material">重磅美丽诺</span>
+            </div>
+            <div class="product-visual">
+              <svg viewBox="0 0 240 190" role="img" aria-label="再穿一件厚针织开衫平面图">
+                <path
+                  d="M64 42 L98 34 L120 74 L142 34 L176 42 L206 110 L178 120 L164 82 L164 162 L76 162 L76 82 L62 120 L34 110 Z"
+                  fill="#e8e0d2"
+                  stroke="#1c1a17"
+                  stroke-width="1.5"
+                  stroke-linejoin="round"
+                />
+                <line x1="120" y1="74" x2="120" y2="162" stroke="#1c1a17" stroke-width="1.5" />
+                <circle cx="114" cy="92" r="3" fill="#8b261d" />
+                <circle cx="114" cy="112" r="3" fill="#8b261d" />
+                <circle cx="114" cy="132" r="3" fill="#8b261d" />
+                <circle cx="114" cy="150" r="3" fill="#8b261d" />
+                <rect x="82" y="122" width="24" height="26" fill="none" stroke="#1c1a17" stroke-width="1" />
+                <rect x="134" y="122" width="24" height="26" fill="none" stroke="#1c1a17" stroke-width="1" />
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3 data-i18n="p3Name">「再穿一件」厚针织开衫</h3>
+              <p class="product-desc" data-i18n="p3Desc">
+                3 针重磅青果领开衫，配漆红纽扣与深贴袋设计，方便随手装入暖手宝与门禁卡。
+              </p>
+              <div class="product-price">$390</div>
+              <div class="product-controls">
+                <label class="sr-only" for="size-cardigan" data-i18n="p3SizeLabel">选择「再穿一件」厚针织开衫尺码</label>
+                <select id="size-cardigan" class="size-select">
+                  <option value="S">S 码</option>
+                  <option value="M" selected>M 码</option>
+                  <option value="L">L 码</option>
+                  <option value="XL">XL 码</option>
+                </select>
+                <button
+                  type="button"
+                  class="btn btn-primary add-to-bag-btn"
+                  data-id="put-another-layer-on-cardigan"
+                  data-price="390"
+                  data-i18n="addToBag"
+                >
+                  加入衣袋
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Item 4 -->
+          <article class="product-card">
+            <div class="product-head">
+              <span data-i18n="p4Code">NO. 04 / 随身袋</span>
+              <span data-i18n="p4Material">16 安帆布</span>
+            </div>
+            <div class="product-visual">
+              <svg viewBox="0 0 240 190" role="img" aria-label="禁止烘干帆布托特包插画">
+                <path d="M90 64 C90 28, 150 28, 150 64" fill="none" stroke="#1c1a17" stroke-width="2" />
+                <rect x="64" y="64" width="112" height="100" fill="#fbfaf7" stroke="#1c1a17" stroke-width="1.5" />
+                <line x1="64" y1="78" x2="176" y2="78" stroke="#dcd6ca" stroke-width="1" />
+                <rect x="102" y="92" width="36" height="36" fill="none" stroke="#8b261d" stroke-width="1.5" />
+                <circle cx="120" cy="110" r="12" fill="none" stroke="#8b261d" stroke-width="1.5" />
+                <line x1="96" y1="86" x2="144" y2="134" stroke="#8b261d" stroke-width="1.8" />
+                <line x1="144" y1="86" x2="96" y2="134" stroke="#8b261d" stroke-width="1.8" />
+                <text x="120" y="148" text-anchor="middle" fill="#1c1a17" font-family="monospace" font-size="8.5" letter-spacing="1">
+                  NO TUMBLE DRYER
+                </text>
+              </svg>
+            </div>
+            <div class="product-body">
+              <h3 data-i18n="p4Name">「禁止烘干」帆布托特包</h3>
+              <p class="product-desc" data-i18n="p4Desc">
+                16 安未漂白原色帆布，漆红印制国际禁止烘干警示符号，容量恰好装下一件折叠好的开衫。
+              </p>
+              <div class="product-price">$45</div>
+              <div class="product-controls">
+                <label class="sr-only" for="size-tote" data-i18n="p4SizeLabel">选择「禁止烘干」帆布托特包尺码</label>
+                <select id="size-tote" class="size-select">
+                  <option value="OS" selected>均码</option>
+                </select>
+                <button
+                  type="button"
+                  class="btn btn-primary add-to-bag-btn"
+                  data-id="no-tumble-dryer-tote"
+                  data-price="45"
+                  data-i18n="addToBag"
+                >
+                  加入衣袋
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Warmth Approval Index -->
+    <section id="warmth-index" class="section section-border">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="warmthEyebrow">03 / 保暖自检工具</p>
+          <h2 data-i18n="warmthHeading">阿姨保暖审核指数</h2>
+          <p class="section-subtitle" data-i18n="warmthSub">
+            滑动选择今日室外气温与你的叠穿方案，立即获取长辈级穿衣审核结果。
+          </p>
+        </div>
+
+        <div class="warmth-panel">
+          <div class="warmth-controls">
+            <div class="control-block">
+              <div class="control-head">
+                <label for="temp-slider" class="control-label" data-i18n="tempLabel">室外气温</label>
+                <div class="unit-toggle" role="group" aria-label="Temperature unit">
+                  <button type="button" id="unit-c" class="unit-btn is-active" aria-pressed="true">°C</button>
+                  <button type="button" id="unit-f" class="unit-btn" aria-pressed="false">°F</button>
+                </div>
+              </div>
+
+              <div class="temp-readout-row">
+                <span id="temp-display" class="temp-display">12°C / 54°F</span>
+                <span id="temp-hint" class="temp-hint">拖动滑块（-10°C 至 30°C）</span>
+              </div>
+
+              <input
+                type="range"
+                id="temp-slider"
+                class="temp-slider"
+                min="-10"
+                max="30"
+                step="1"
+                value="12"
+              >
+              <div class="slider-scale" aria-hidden="true">
+                <span id="scale-min">-10°C</span>
+                <span id="scale-mid">10°C</span>
+                <span id="scale-max">30°C</span>
+              </div>
+            </div>
+
+            <div class="control-block">
+              <label for="layer-select" class="control-label" data-i18n="layerLabel">当前叠穿方案</label>
+              <select id="layer-select" class="layer-select">
+                <option value="0" data-i18n="layerOpt0">单穿短袖 T 恤（“我不怕冷”）</option>
+                <option value="1" selected data-i18n="layerOpt1">牛津纺衬衫 + 「日常」圆领羊毛衫</option>
+                <option value="2" data-i18n="layerOpt2">保暖打底 + 「复古」高领羊绒衫</option>
+                <option value="3" data-i18n="layerOpt3">打底衣 + 圆领羊毛衫 + 「再穿一件」厚针织开衫</option>
+                <option value="4" data-i18n="layerOpt4">保暖内衣 + 双层美丽诺 + 羽绒外套 + 围巾</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="verdict-card" aria-live="polite">
+            <div class="verdict-top">
+              <span id="verdict-badge" class="verdict-badge status-warn">有待观察</span>
+              <span id="verdict-score" class="verdict-score">64 / 100</span>
+            </div>
+
+            <div class="verdict-meter" aria-hidden="true">
+              <div id="verdict-meter-fill" class="verdict-meter-fill status-warn" style="width: 64%;"></div>
+            </div>
+
+            <h3 id="verdict-title" class="verdict-title">领口保暖仍需加强</h3>
+            <blockquote id="verdict-quote" class="verdict-quote">
+              “十二度只穿这一件？待会儿傍晚起风了，脖子透风可别喊冷。”
+            </blockquote>
+            <p class="verdict-rec-line">
+              <strong data-i18n="verdictRecPrefix">穿衣建议：</strong>
+              <span id="verdict-rec">建议加穿防风外衣，或换成「复古」高领羊绒衫护住颈部。</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Care & Composition Section -->
+    <section id="care" class="section section-border">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow" data-i18n="careEyebrow">04 / 材质与洗护准则</p>
+          <h2 data-i18n="careHeading">纤维规格与洗衣纪律</h2>
+          <p class="section-subtitle" data-i18n="careSub">
+            天然动物纤维温润挺括，但前提是千万别让它走进高温滚筒。
+          </p>
+        </div>
+
+        <div class="care-grid">
+          <div class="care-ledger">
+            <dl class="ledger-list">
+              <div class="ledger-row">
+                <dt data-i18n="careK1">纤维成分</dt>
+                <dd data-i18n="careV1">19.5µm 澳洲超细美丽诺羊毛、优质山羊绒混纺，以及 16 安未漂白纯棉帆布。</dd>
+              </div>
+              <div class="ledger-row">
+                <dt data-i18n="careK2">织造工艺</dt>
+                <dd data-i18n="careV2">全成型织片配合手工逐针对目套口，消除生硬的肩部厚接缝。</dd>
+              </div>
+              <div class="ledger-row">
+                <dt data-i18n="careK3">洗涤方式</dt>
+                <dd data-i18n="careV3">使用中性羊毛洗剂冷水轻柔手洗（不超过 20°C / 68°F），洗后以干毛巾按压吸水，切勿拧绞。</dd>
+              </div>
+              <div class="ledger-row">
+                <dt data-i18n="careK4">晾晒方式</dt>
+                <dd data-i18n="careV4">在阴凉通风处平铺整理版型自然晾干，远离暖气片与正午烈日直晒。</dd>
+              </div>
+            </dl>
+
+            <div class="care-icons" aria-label="洗护标识">
+              <div class="care-icon-item">
+                <svg viewBox="0 0 36 36" aria-hidden="true">
+                  <path d="M5 13h26l-3 14H8L5 13z" fill="none" stroke="#1c1a17" stroke-width="1.5" />
+                  <path d="M12 10v7c0 2 2 3 6 3s6-1 6-3v-7" fill="none" stroke="#1c1a17" stroke-width="1.5" />
+                </svg>
+                <span data-i18n="careIcon1">冷水手洗</span>
+              </div>
+              <div class="care-icon-item">
+                <svg viewBox="0 0 36 36" aria-hidden="true">
+                  <rect x="6" y="6" width="24" height="24" fill="none" stroke="#1c1a17" stroke-width="1.5" />
+                  <line x1="10" y1="18" x2="26" y2="18" stroke="#1c1a17" stroke-width="1.5" />
+                </svg>
+                <span data-i18n="careIcon2">平铺晾干</span>
+              </div>
+              <div class="care-icon-item">
+                <svg viewBox="0 0 36 36" aria-hidden="true">
+                  <path d="M8 24h20l-2-8H12c-2 0-4 2-4 8z" fill="none" stroke="#1c1a17" stroke-width="1.5" />
+                  <path d="M13 16l2-5h9" fill="none" stroke="#1c1a17" stroke-width="1.5" />
+                  <circle cx="18" cy="21" r="1.2" fill="#1c1a17" />
+                </svg>
+                <span data-i18n="careIcon3">低温蒸汽</span>
+              </div>
+              <div class="care-icon-item is-danger">
+                <svg viewBox="0 0 36 36" aria-hidden="true">
+                  <rect x="6" y="6" width="24" height="24" fill="none" stroke="#8b261d" stroke-width="1.5" />
+                  <circle cx="18" cy="18" r="8" fill="none" stroke="#8b261d" stroke-width="1.5" />
+                  <line x1="4" y1="4" x2="32" y2="32" stroke="#8b261d" stroke-width="1.8" />
+                  <line x1="32" y1="4" x2="4" y2="32" stroke="#8b261d" stroke-width="1.8" />
+                </svg>
+                <span data-i18n="careIcon4">禁止烘干</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="warning-box" aria-label="小笼包烘干缩水警告">
+            <div class="warning-head">
+              <svg class="warning-svg" viewBox="0 0 44 44" aria-hidden="true">
+                <rect x="4" y="4" width="36" height="36" fill="none" stroke="#8b261d" stroke-width="1.8" />
+                <circle cx="22" cy="22" r="11" fill="none" stroke="#8b261d" stroke-width="1.5" />
+                <line x1="3" y1="3" x2="41" y2="41" stroke="#8b261d" stroke-width="2" />
+                <line x1="41" y1="3" x2="3" y2="41" stroke="#8b261d" stroke-width="2" />
+              </svg>
+              <div>
+                <p class="warning-eyebrow" data-i18n="warnEyebrow">重要洗护警示</p>
+                <h3 data-i18n="warnHeading">小笼包烘干缩水警告</h3>
+              </div>
+            </div>
+            <p data-i18n="warnP1">
+              严禁在任何情况下将 YOUNG MORE SAY™ 羊毛针织放入滚筒烘干机。高温与持续翻滚会让羊毛纤维鳞片剧烈锁死毡化，直接把一件男款大码毛衣缩成一只紧实、带褶、弹牙的「小笼包」。
+            </p>
+            <p class="warning-note" data-i18n="warnP2">
+              小笼包缩水了还能趁热蘸醋吃掉，毡化的羊毛衫却再也穿不回身。请务必平铺阴干。
+            </p>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <p class="footer-title">YOUNG MORE SAY™ <span lang="zh-Hans">羊毛衫</span></p>
+        <p class="footer-domain" data-i18n="footerDomain">youngmoresay.com · 针织服饰编辑展示站</p>
+      </div>
+      <div class="footer-links">
+        <a href="#heritage" data-i18n="navHeritage">品牌故事</a>
+        <a href="#capsule" data-i18n="navCapsule">首发系列</a>
+        <a href="#warmth-index" data-i18n="navWarmth">保暖指数</a>
+        <a href="#care" data-i18n="navCare">护理说明</a>
+      </div>
+      <p class="footer-colophon" data-i18n="footerColophon">
+        本站制作过程零烘干机参与。出门前请再加一件。
+      </p>
+    </div>
+  </footer>
+
+  <!-- Garment Bag Modal -->
+  <div
+    id="bag-modal"
+    class="modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="bag-modal-title"
+    hidden
+  >
+    <div class="modal-backdrop" data-close-modal="true"></div>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <p class="eyebrow" data-i18n="modalEyebrow">已选单品</p>
+          <h2 id="bag-modal-title" data-i18n="modalTitle">衣袋 GARMENT BAG</h2>
+        </div>
+        <button
+          type="button"
+          id="close-bag-btn"
+          class="modal-close"
+          aria-label="关闭衣袋"
+        >
+          ×
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div id="bag-empty" class="bag-empty">
+          <p data-i18n="bagEmptyTitle">你的衣袋目前是空的。</p>
+          <p class="bag-empty-sub" data-i18n="bagEmptySub">阿姨已经注意到你出门时还是没多带一件毛衣。</p>
+        </div>
+
+        <ul id="bag-items" class="bag-items" aria-label="衣袋内的商品"></ul>
+
+        <div id="checkout-notice" class="checkout-notice" hidden>
+          <p class="notice-title" data-i18n="checkoutNoticeTitle">静态展示页面提示 — 未生成真实订单</p>
+          <p id="checkout-notice-text"></p>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <div class="bag-summary-row">
+          <span data-i18n="bagTotalLabel">预估总计</span>
+          <strong id="bag-total">$0</strong>
+        </div>
+        <div class="modal-actions">
+          <button type="button" id="clear-bag-btn" class="btn btn-ghost" data-i18n="clearBagBtn">清空衣袋</button>
+          <button type="button" id="checkout-btn" class="btn btn-primary" disabled data-i18n="checkoutBtn">
+            前往结算
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
