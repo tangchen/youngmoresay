@@ -39,6 +39,7 @@
       navWarmth: "保暖指数",
       navCare: "护理说明",
       bagButtonLabel: "衣袋",
+      heroRetroSeal: "★ 1986 优质名牌 · 敬请认准 ★",
       heroEyebrow: "ARCHIVE 01 / 秋冬针织企划",
       heroPhoneticSub: "精纺美丽诺羊毛针织",
       heroLead:
@@ -167,6 +168,7 @@
       navWarmth: "Warmth Index",
       navCare: "Care",
       bagButtonLabel: "GARMENT BAG",
+      heroRetroSeal: "★ EST. 1986 · CERTIFIED WOOL MILL ★",
       heroEyebrow: "ARCHIVE 01 / AUTUMN — WINTER KNITWEAR",
       heroPhoneticSub: "n. wool sweater",
       heroLead:
